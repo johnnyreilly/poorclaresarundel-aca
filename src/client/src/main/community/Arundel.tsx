@@ -11,7 +11,7 @@ import spire from './images/Spire.jpg';
 import woodchester from './images/Woodchester.jpg';
 import bulwell from './images/Bulwell.jpg';
 import community2018 from './images/Community2018.webp';
-import community2024 from './images/Community2024.webp';
+import community2026 from './images/Community2026.webp';
 import communityTripAroundHouse from '../../static/communityTripAroundHouse.pdf';
 
 export const arundelPath = '/community-arundel';
@@ -20,7 +20,13 @@ export const Arundel: React.FC<React.PropsWithChildren<unknown>> = (_props) => (
     <>
         <h3>The Arundel Community</h3>
 
-        <img src={community2024} alt="The Community, in 2024" />
+        <PictureCard
+            src={community2026}
+            alt="Most of the community with the Bishop, December 2026"
+            style={{ maxWidth: 800 }}
+        >
+            Most of the community with the Bishop, December 2026.
+        </PictureCard>
 
         <p>
             We are a group of women who love God and seek to live together a life centred on prayer and praise. The
