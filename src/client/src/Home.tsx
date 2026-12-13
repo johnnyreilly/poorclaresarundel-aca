@@ -1,8 +1,6 @@
 import { Link } from 'react-router';
 import { Anchor, Container, Text, Title } from '@mantine/core';
 import house from './images/house.jpg';
-import myPeaceIGiveYou from './images/my-peace-i-give-you.avif';
-import { myPeaceIGiveYouPath } from './main/MyPeaceIGiveYou';
 import './Home.css';
 import { Footer } from './components/Footer';
 
@@ -37,10 +35,6 @@ export function Home() {
                 </header>
 
                 <main role="main" className="home-cover">
-                    <Link to={myPeaceIGiveYouPath} title="We made an album...">
-                        <img id="my-peace-i-give-you" src={myPeaceIGiveYou} alt="We made an album..." />
-                    </Link>
-
                     <Link to="/us" title="Learn more about us...">
                         <img id="house" src={house} alt="Click here to enter..." />
                     </Link>
