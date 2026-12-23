@@ -8,9 +8,11 @@ import oComeEmmanuelSmall from '../images/o-come-emmanuel-small.jpg';
 
 export const lightForTheWorldPath = '/light-for-the-world';
 
+const isDecember = new Date().getMonth() === 11;
+
 export const LightForTheWorld: React.FC<React.PropsWithChildren<unknown>> = (_props) => (
     <>
-        <PictureCard float="end" src={new Date().getMonth() === 11 ? oComeEmmanuelSmall : lightForTheWorldSmall} />
+        <PictureCard float="end" src={isDecember ? oComeEmmanuelSmall : lightForTheWorldSmall} />
 
         <h3>Light for the World</h3>
 
