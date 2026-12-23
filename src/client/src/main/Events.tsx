@@ -9,18 +9,25 @@ import taize from './images/Taize.png';
 
 export const eventsPath = '/events';
 
+/** The year of the coming Christmas: this year, or next year once Christmas Day has passed */
+function getChristmasYear(now: Date) {
+    const afterChristmasDay = now.getMonth() === 11 && now.getDate() > 25;
+    return afterChristmasDay ? now.getFullYear() + 1 : now.getFullYear();
+}
+
 export const Events: React.FC<React.PropsWithChildren<unknown>> = (_props) => {
+    const christmasYear = getChristmasYear(new Date());
     const eventStructuredData = {
         '@context': 'https://schema.org',
         '@type': 'Event',
-        name: 'Christmas',
-        startDate: '2021-12-24T17:30',
-        endDate: '2021-12-25T10:00',
+        name: 'Christmas at the Convent of Poor Clares',
+        startDate: `${christmasYear}-12-24T17:30`,
+        endDate: `${christmasYear}-12-25T09:30`,
         eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
         eventStatus: 'https://schema.org/EventScheduled',
         location: {
             '@type': 'Place',
-            name: 'Convent of Poor Clares ',
+            name: 'Convent of Poor Clares',
             address: {
                 '@type': 'PostalAddress',
                 addressLocality: 'Crossbush, Arundel',
@@ -29,8 +36,8 @@ export const Events: React.FC<React.PropsWithChildren<unknown>> = (_props) => {
             },
         },
         image: [crib],
-        description: `Christmas Eve - 5.30pm: 1st Vespers, 11.15pm: Blessing of the Crib and Midnight Mass.
-Christmas Day - 8.30am: Christmas Morning Mass, please join us for refreshments afterwards`,
+        description: `Christmas Eve - 5.30pm: Evening Prayer, 8.30pm: Office of Readings and blessing of the Crib.
+Christmas Day - 7.30am: Morning Prayer, 8.30am: Holy Mass.`,
         organizer: {
             '@type': 'CatholicChurch',
             name: 'Convent of Poor Clares',
@@ -160,9 +167,9 @@ Christmas Day - 8.30am: Christmas Morning Mass, please join us for refreshments 
 
             <h5>Christmas Eve</h5>
 
-            <p>5pm Evening Prayer</p>
+            <p>5.30pm Evening Prayer</p>
 
-            <p>8pm Office of Readings and blessing of the Crib</p>
+            <p>8.30pm Office of Readings and blessing of the Crib</p>
 
             <PictureCard float="end" src={crib} />
 
