@@ -160,9 +160,9 @@ Christmas Day - 8.30am: Christmas Morning Mass, please join us for refreshments 
 
             <h5>Christmas Eve</h5>
 
-            <p>5pm Evening Prayer</p>
+            <p>5.30pm Evening Prayer</p>
 
-            <p>8pm Office of Readings and blessing of the Crib</p>
+            <p>8.30pm Office of Readings and blessing of the Crib</p>
 
             <PictureCard float="end" src={crib} />
 
