@@ -4,11 +4,13 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Anchor, Text } from '@mantine/core';
 import './Footer.css';
 
+const currentYear = new Date().getFullYear();
+
 export function Footer() {
     return (
         <footer>
             <Text size="sm" mb="sm">
-                © Community of Poor Clares, Arundel 2014-{new Date().getFullYear()}
+                © Community of Poor Clares, Arundel 2014-{currentYear}
                 <br /> Convent of Poor Clares, Crossbush, Arundel, BN18 9PJ
             </Text>
             <Text size="sm">

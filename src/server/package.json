@@ -9,30 +9,26 @@
         "client": "pnpm run client:build && pnpm run client:copy",
         "client:build": "cd ../client && pnpm run build",
         "client:copy": "cpx \"../client/dist/**/*\" client/dist",
-        "lint": "eslint ./src",
+        "lint": "oxlint src",
         "start": "node dist/index.js",
         "watch": "cross-env NODE_ENV=development nodemon --watch src/**/* -e ts,tsx --exec ts-node src/server/server.ts"
     },
     "dependencies": {
-        "@fastify/helmet": "^13.2.0",
+        "@fastify/helmet": "^13.2.1",
         "@fastify/static": "^11.0.0",
         "applicationinsights": "^3.17.1",
-        "fastify": "^5.12.8",
+        "fastify": "^5.12.10",
         "fastify-plugin": "^6.0.1",
-        "form-data": "^4.0.6",
-        "mailgun.js": "^14.1.1"
+        "form-data": "^4.0.7",
+        "mailgun.js": "^14.1.2"
     },
     "devDependencies": {
-        "@eslint/js": "^10.0.1",
-        "@types/node": "^26.0.0",
-        "@typescript-eslint/eslint-plugin": "^8.74.0",
-        "@typescript-eslint/parser": "^8.74.0",
-        "cpx2": "^9.1.0",
+        "@types/node": "^26.6.12",
+        "cpx2": "^9.1.1",
         "cross-env": "^10.1.0",
-        "eslint": "^10.15.0",
         "nodemon": "^3.1.14",
+        "oxlint": "^1.99.0",
         "ts-node": "^10.9.2",
-        "typescript": "^6.0.3",
-        "typescript-eslint": "^8.74.0"
+        "typescript": "^7.1.2"
     }
 }

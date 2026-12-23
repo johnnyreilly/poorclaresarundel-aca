@@ -35,7 +35,7 @@ Per project, from `src/client` or `src/server`:
 
 ```shell
 pnpm run build        # client: tsc -b && vite build; server: tsc
-pnpm run lint         # eslint
+pnpm run lint         # oxlint
 ```
 
 There are no automated tests. Before finishing a change, run `pnpm run build` and `pnpm run lint` in each project you touched; that is exactly what CI checks.
@@ -66,7 +66,7 @@ There are no automated tests. Before finishing a change, run `pnpm run build` an
 ## Code style
 
 - Prettier settings are in `src/.prettierrc.js`: 4-space indent, single quotes, 120 character line width.
-- TypeScript throughout; keep both projects free of ESLint errors.
+- TypeScript throughout; keep both projects free of oxlint errors (config in each project's `.oxlintrc.json`).
 - Follow the patterns of neighbouring files rather than introducing new libraries or abstractions.
 
 ## CI and deployment

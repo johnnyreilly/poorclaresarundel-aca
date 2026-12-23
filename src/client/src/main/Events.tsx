@@ -15,8 +15,9 @@ function getChristmasYear(now: Date) {
     return afterChristmasDay ? now.getFullYear() + 1 : now.getFullYear();
 }
 
+const christmasYear = getChristmasYear(new Date());
+
 export const Events: React.FC<React.PropsWithChildren<unknown>> = (_props) => {
-    const christmasYear = getChristmasYear(new Date());
     const eventStructuredData = {
         '@context': 'https://schema.org',
         '@type': 'Event',
